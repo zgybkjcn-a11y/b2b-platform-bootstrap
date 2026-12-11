@@ -1,0 +1,5 @@
+{
+  "version": "v0.2.51",
+  "rollbackCompatibleFrom": ["v0.2.50", "v0.2.47"],
+  "notes": "Hotfix for site structured data creation & preparation Postgres CHECK constraints: use origin='page_finding' with non-null origin_url in POST /structured-data to satisfy agent_requests_check, and add expand-first migration 057 to allow kind='structured_data' in agent_preparations_kind_check."
+}
