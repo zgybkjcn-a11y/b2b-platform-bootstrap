@@ -1,0 +1,5 @@
+{
+  "version": "v0.2.49",
+  "rollbackCompatibleFrom": ["v0.2.47"],
+  "notes": "Lightweight site-level structured data (site_structured_data_v1 / settings:8) 4-step workflow: pre-check, deterministic human-reviewed enable candidate, post-write sample-page readback verification, and reviewed restore_change. No schema migrations (schema056 unchanged); WordPress Bridge 0.9.2 unchanged; pairs with Runner 0.10.2. v0.2.48 failed CI solely due to missing bootstrap/versions manifest."
+}
