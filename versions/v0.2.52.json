@@ -1,0 +1,5 @@
+{
+  "version": "v0.2.52",
+  "rollbackCompatibleFrom": ["v0.2.51", "v0.2.50", "v0.2.47"],
+  "notes": "Default structured-data UI environment to production (T02) and add read-only task/execution observability (C05: GET /api/agent-requests/anomalies, trace in GET /:id, list anomaly banner, workspace trace card). Zero database schema migrations (stays on schema057); fully rollback-compatible with v0.2.51."
+}
