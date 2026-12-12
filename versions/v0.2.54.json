@@ -1,0 +1,5 @@
+{
+  "version": "v0.2.54",
+  "rollbackCompatibleFrom": ["v0.2.53", "v0.2.52", "v0.2.51", "v0.2.50", "v0.2.47"],
+  "notes": "UX and automation workflow improvements: ReviewInbox shortcut modifier guard and inline execution, AutomationWorkspace parallel fetch and auto-refresh, RecommendationWorkspace terminal-state polling stop, RecommendationList outcome_unknown filter and reset, ExecuteActionButton collapsible intent form, standing authorization auto-execution hook on candidate generation, and bounded-concurrency followup worker with error classification. Zero database schema migrations (stays on schema057)."
+}
