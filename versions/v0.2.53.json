@@ -1,0 +1,5 @@
+{
+  "version": "v0.2.53",
+  "rollbackCompatibleFrom": ["v0.2.52", "v0.2.51", "v0.2.50", "v0.2.47"],
+  "notes": "Consolidated release combining T02 (default structured-data env to production), C05 (task/execution observability), C03 (DataTableShell unification), C04 (web image docs trim), and C06 (workflow funnel tracking). Zero database schema migrations (stays on schema057); fully rollback-compatible with v0.2.51."
+}
