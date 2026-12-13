@@ -1,0 +1,5 @@
+{
+  "version": "v0.2.55",
+  "rollbackCompatibleFrom": ["v0.2.54", "v0.2.53", "v0.2.52", "v0.2.51", "v0.2.50", "v0.2.47"],
+  "notes": "Observability and operations improvements: aggregate stuck preparation anomalies per request, add anomaly environment filter and expand/collapse in RecommendationList, add one-click read-only recheck helper for proven-unwritten outcome_unknown executions, and expose platform admin Growth Schedule Outbox dead-letter list/replay APIs. Zero database schema migrations (stays on schema057)."
+}
