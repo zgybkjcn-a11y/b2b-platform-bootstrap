@@ -1,0 +1,5 @@
+{
+  "version": "v0.2.56",
+  "rollbackCompatibleFrom": ["v0.2.55", "v0.2.54", "v0.2.53", "v0.2.52", "v0.2.51", "v0.2.50", "v0.2.47"],
+  "notes": "Self-use workflow streamlining: add one-click approve-and-execute shortcut API/BFF/UI (RecommendationWorkspace and ReviewInbox), auto-prepare on finding/structured-data creation and auto-generate candidate diff when snapshots complete, streamline RecommendationWorkspace primary view with stepper and collapsible secondary panels, and promote content drafts to top-level navigation with dedicated /content page. Zero database schema migrations (stays on schema057)."
+}
