@@ -1,0 +1,5 @@
+{
+  "version": "v0.2.58",
+  "rollbackCompatibleFrom": ["v0.2.57", "v0.2.56", "v0.2.55", "v0.2.54", "v0.2.53", "v0.2.52", "v0.2.51", "v0.2.50", "v0.2.47"],
+  "notes": "Persist pending auto-generate diff registry in Redis (15m TTL with in-memory fallback), auto-advance ReviewInbox to the next recommendation after approve-and-execute, and log sanitized upstream error excerpts on AI non-200 responses. Zero database schema migrations (stays on schema057)."
+}
