@@ -1,8 +1,8 @@
 {
-  "version": "v0.2.56",
-  "repositoryCommit": "e613cca558e602c5e3a42eb77e91c6c9448cbc85",
-  "apiImage": "ghcr.io/zgybkjcn-a11y/b2b-platform-api:v0.2.56",
-  "apiImageDigest": "sha256:6a01df8355f5da81573ecf5f8e5fada7ba69f7f705a2e24c241ec803cefceae2",
-  "webImage": "ghcr.io/zgybkjcn-a11y/b2b-platform-web:v0.2.56",
-  "webImageDigest": "sha256:9cc08f8eee474fa825683c833e2958daa54d91d5e0b59be614ef2b0be943d92e"
+  "version": "v0.2.57",
+  "repositoryCommit": "1a9b6f5262078df353b6ef90c504e753bbb57693",
+  "apiImage": "ghcr.io/zgybkjcn-a11y/b2b-platform-api:v0.2.57",
+  "apiImageDigest": "sha256:5495bf6bdbcf9da186cabfcba4673a5bdcd6e60fb6e3c9d75367e3fc4ed8ef45",
+  "webImage": "ghcr.io/zgybkjcn-a11y/b2b-platform-web:v0.2.57",
+  "webImageDigest": "sha256:51f59308dab9efe5c888ea4db17f877fc1f5e5cf8334e8ca518b81da366b0888"
 }

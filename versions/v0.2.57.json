@@ -1,0 +1,5 @@
+{
+  "version": "v0.2.57",
+  "rollbackCompatibleFrom": ["v0.2.56", "v0.2.55", "v0.2.54", "v0.2.53", "v0.2.52", "v0.2.51", "v0.2.50", "v0.2.47"],
+  "notes": "Extend auto-prepare and auto-generate diff pipeline to generic POST /api/agent-requests (manual tasks, report issues, content drafts, visibility, and growth opportunities) and align create modal / list / content-draft button labels. Zero database schema migrations (stays on schema057)."
+}
