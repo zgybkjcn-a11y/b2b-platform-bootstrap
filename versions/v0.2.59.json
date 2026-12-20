@@ -1,0 +1,5 @@
+{
+  "version": "v0.2.59",
+  "rollbackCompatibleFrom": ["v0.2.58", "v0.2.57", "v0.2.56", "v0.2.55", "v0.2.54", "v0.2.53", "v0.2.52", "v0.2.51", "v0.2.50", "v0.2.47"],
+  "notes": "Add independent homepage Title snapshot evidence for SEO readiness while preserving the existing Description flow. Zero database schema migrations (stays on schema057)."
+}
