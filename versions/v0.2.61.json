@@ -1,0 +1,5 @@
+{
+  "version": "v0.2.61",
+  "rollbackCompatibleFrom": ["v0.2.60", "v0.2.59", "v0.2.58", "v0.2.57", "v0.2.56", "v0.2.55", "v0.2.54", "v0.2.53", "v0.2.52", "v0.2.51", "v0.2.50", "v0.2.47"],
+  "notes": "Omit redundant seoEdit/seoField from resource_snapshot preparation targets when seoRepairIntent is already present on per-page SEO review child requests so Runner 0.10.3 PreparationTarget validation accepts them. Zero database schema migrations (stays on schema058)."
+}
