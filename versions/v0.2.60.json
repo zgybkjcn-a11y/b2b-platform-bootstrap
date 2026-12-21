@@ -1,0 +1,5 @@
+{
+  "version": "v0.2.60",
+  "rollbackCompatibleFrom": ["v0.2.59", "v0.2.58", "v0.2.57", "v0.2.56", "v0.2.55", "v0.2.54", "v0.2.53", "v0.2.52", "v0.2.51", "v0.2.50", "v0.2.47"],
+  "notes": "Allow homepage_title_seo_v1 in agent_seo_intent_shape CHECK constraint (migration 058_agent_homepage_title_seo_intent.sql) so per-page SEO review requests can be created for homepage Title plans, and add homepage_title_seo_v1 UI labels."
+}
