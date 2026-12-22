@@ -1,0 +1,5 @@
+{
+  "version": "v0.2.62",
+  "rollbackCompatibleFrom": ["v0.2.61", "v0.2.60", "v0.2.59", "v0.2.58", "v0.2.57", "v0.2.56", "v0.2.55", "v0.2.54", "v0.2.53", "v0.2.52", "v0.2.51", "v0.2.50", "v0.2.47"],
+  "notes": "Support controlled category term Title SEO (term_title_seo_v1) and module page Title SEO draft (module_page_title_seo_draft_v1) end-to-end with Runner 0.10.4, widen agent_seo_intent_shape CHECK constraint in migration 059_agent_term_and_module_title_seo_intent.sql, and display rendered title in CandidateActionsPanel for title repairs."
+}
