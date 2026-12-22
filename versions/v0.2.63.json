@@ -1,0 +1,5 @@
+{
+  "version": "v0.2.63",
+  "rollbackCompatibleFrom": ["v0.2.62", "v0.2.61", "v0.2.60", "v0.2.59", "v0.2.58", "v0.2.57", "v0.2.56", "v0.2.55", "v0.2.54", "v0.2.53", "v0.2.52", "v0.2.51", "v0.2.50", "v0.2.47"],
+  "notes": "Show full preparation trace details with batchId in observability, streamline SEO plan parent review UI (hide execution-only stepper/candidate/receipts until entering child review, keep regenerate plan button label), and fix Meta Title copy in child SEO review notice."
+}
